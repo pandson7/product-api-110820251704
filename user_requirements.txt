@@ -1,0 +1,13 @@
+USER REQUIREMENTS:
+
+You need to expose an API for accessing product specifications such as product name, category, brand etc. from the database. The data will be in JSON format and will have a flexible schema. Additionally, create sample data and save it in the dynamodb database. Trigger API endpoint to retrieve sample data.
+
+KEY REQUIREMENTS:
+1. API for accessing product specifications (name, category, brand, etc.)
+2. Data stored in JSON format with flexible schema
+3. Use DynamoDB as the database
+4. Create sample data and save to DynamoDB
+5. Trigger API endpoint to retrieve sample data
+6. Flexible schema support for product attributes
+
+PROJECT PATH: /home/pandson/echo-architect-artifacts/product-api-110820251704
